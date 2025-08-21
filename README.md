@@ -1,1 +1,0 @@
-# AI-Powered-Personalized-Learning-Platform-for-Pakistan-s-Public-and-Rural-Schools
