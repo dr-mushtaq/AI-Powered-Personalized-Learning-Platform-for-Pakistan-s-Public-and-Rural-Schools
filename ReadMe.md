@@ -1,6 +1,6 @@
 # 📚 AI-Powered Personalized Learning Platform for Pakistan’s Public and Rural Schools
 
-![Project Banner](A_flat-style_digital_illustration_infographic_feat.png)
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/34963b3e-2c54-474e-92d7-7445028721e1" />
 
 ---
 
@@ -83,3 +83,4 @@ gantt
     App & Dashboard Development         :         w3, 2025-09-08, 7d
     section Week 4
     Integration & Testing               :         w4, 2025-09-15, 7d
+
